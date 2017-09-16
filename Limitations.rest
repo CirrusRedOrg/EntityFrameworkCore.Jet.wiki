@@ -3,6 +3,11 @@ Jet Limitations
 
 When using the Jet provider, there are a few limitations you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to Entity Framework Core.
 
+Target CPU Limitations
+----------------------
+
+EntityFrameworkCore.Jet uses OleDB provider for Microsoft Access to access to mdb and accdb files. Microsoft says that only 32bit or 64bit of the OleDB provider can be installed (but you can find some articles to install both). If you have Microsoft Access installed, the platform of the OleDB provider is the same of Microsoft Access (usually 32bits). When you compile your .Net application you have to choose the right Platform or it could not run. The provider published on [NuGet](https://www.nuget.org/packages/EntityFrameworkCore.Jet/) is compiled with AnyCPU Platform.
+
 Modeling Limitations
 --------------------
 
