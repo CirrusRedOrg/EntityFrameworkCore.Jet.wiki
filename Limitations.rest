@@ -8,14 +8,17 @@ Modeling Limitations
 
 The common relational library (shared by Entity Framework relational database providers) defines APIs for modelling concepts that are common to most relational database engines.
 Unsupported concepts:
+
 * Schemas
 * Sequences
 * Rowversion
 
-Unsupported concepts implemented by the provider with some limitations
+Unsupported concepts implemented by the provider with some limitations:
+
 * Guid
 
-Unsupported concepts masked by the provider
+Unsupported concepts masked by the provider:
+
 * DateTimeOffsett
 * Ansi strings
 
@@ -79,7 +82,7 @@ The Jet database engine does not support some schema operations that are support
 
 Foreign key Limitations
 -----------------------
-Common databases consider a reference null if one of the columns of the foreign key constraint is null.
+Common databases consider a reference null if one of the columns of the foreign key constraint is null.  
 On Jet, to have a null reference, all the columns of a foreign key constraint must be set to null.
 
 
