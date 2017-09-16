@@ -1,4 +1,4 @@
-When using the Jet Entity Framework Core provider there are some [Limitations] about migrations, data types and target cpu. So please check them before start using the provider.  
+When using the Jet Entity Framework Core provider there are some [Limitations](Limitations) about migrations, data types and target cpu. So please check them before start using the provider.  
 There are also other limitations related to Jet Database Engine most related to the data size and the query complexity.
 
 ## Latest version of NuGet Package Manager and PowerShell
