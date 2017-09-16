@@ -77,9 +77,6 @@ The Jet database engine does not support some schema operations that are support
 | RestartSequence         | |no|       | |no|       |
 +-------------------------+------------+------------+
 
-.. tip::
-  You can workaround some of these limitations by manually writing code in your migrations to perform a table rebuild. A table rebuild involves renaming the existing table, creating a new table, copying data to the new table, and dropping the old table. You will need to use the ``Sql(string)`` method to perform some of these steps.
-
 Foreign key Limitations
 -----------------------
 Common databases consider a reference null if one of the columns of the foreign key constraint is null.
