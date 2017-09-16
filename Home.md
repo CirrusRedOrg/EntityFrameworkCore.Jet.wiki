@@ -1,3 +1,5 @@
+This documentation is derived from [ErikEJ](https://github.com/ErikEJ) work.
+
 # Entity Framework Core
 Entity Framework is Microsoft's recommended data access technology for new applications in .NET. 
 
